@@ -1,0 +1,11 @@
+ProjectAkhir — AdminPlus 1.9.0
+1. Backup folder ProjectAkhir lama. Ekstrak ZIP ke C:\laragon\www (jangan menimpa folder lama; rename dahulu).
+2. Start Laragon, buka Terminal, cd C:\laragon\www\ProjectAkhir.
+3. Jalankan php artisan config:clear, php artisan migrate, php artisan db:seed, php artisan storage:link, php artisan serve.
+   Alternatif untuk instalasi pertama: SETUP-LARAGON.bat dari Terminal Laragon.
+4. Website: http://127.0.0.1:8000 ; Admin: http://127.0.0.1:8000/admin/login
+   Email admin@example.com ; Password admin12345 (akun demo lokal, ganti sebelum publikasi).
+5. Database SQLite asli dipertahankan. Migration akan membuat tabel yang belum ada. Seeder menambah data demo dan memperbarui akun/demo artikel; jangan jalankan ulang jika sudah mengubah data demo.
+6. Jika PHP tidak mendukung SQLite, aktifkan pdo_sqlite dan sqlite3 di Laragon. Laravel memerlukan PHP yang sesuai composer.lock.
+7. Template AdminPlus tema 1 diadaptasi ke layout Blade; aset lokal di public/adminplus/assets. Bootstrap 4 lama dipertahankan agar form dan tabel tetap kompatibel. Demo HTML tidak dijadikan halaman aplikasi.
+8. Validasi di lingkungan pembuat: lint PHP; runtime Laravel belum diuji karena ekstensi PHP SQLite dan mbstring tidak tersedia.
